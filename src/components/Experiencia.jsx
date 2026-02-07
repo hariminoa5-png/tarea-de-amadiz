@@ -8,7 +8,7 @@ function Experiencia() {
         <iframe
           width="100%"
           height="360"
-          src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          src="https://www.youtube.com/embed/MMlcvuZ7fco"
           title="Experiencia Personal"
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -18,9 +18,7 @@ function Experiencia() {
       </div>
       
       <p style={{ marginTop: '15px', fontSize: '14px', color: '#666' }}>
-        <strong>Nota:</strong> Reemplaza "YOUR_VIDEO_ID" con el ID de tu video de YouTube.
-        <br />
-        El video debe mostrar tu rostro en una esquina y durar máximo 5 minutos.
+        <strong>Nota:</strong> Este es el video de la experiencia.
       </p>
     </div>
   );
